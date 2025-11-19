@@ -1,0 +1,22 @@
+.listing-card {
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.listing-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.social-icons a {
+  font-size: 1.2rem;
+  transition: transform 0.2s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
